@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"KasirTest::testTambahItemDanHitungSubtotal":0.014,"KasirTest::testValidasiInputItemTidakValid":0.002,"KasirTest::testHitungTotalDenganDiskonDanPajak":0,"KasirTest::testValidasiDiskonMelebihiBatas":0,"KasirTest::testProsesPembayaranBerhasil":0,"KasirTest::testProsesPembayaranUangKurang":0,"KasirTest::testSetTipePesananValidDanInvalid":0}}
