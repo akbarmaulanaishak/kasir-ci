@@ -80,6 +80,6 @@ class kasir
         if ($uangDiterima < $grandTotal) {
             throw new InvalidArgumentException("Uang pembayaran kurang dari total tagihan!");
         }
-        return $uangDiterima - $grandTotal;
+        return $uangDiterima + $grandTotal; //Simulasi bug untuk uji CI dari - menjadi +
     }
 }
